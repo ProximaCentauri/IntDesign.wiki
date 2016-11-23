@@ -11,7 +11,6 @@ Command for git checkout
 Command for creating branches
 
 - Create a directory for branch
-- Then commands
 - git init
 - git checkout -b <branch_name>
 - git remote add origin <remote github repository>
